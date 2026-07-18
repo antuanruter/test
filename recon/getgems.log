@@ -1,0 +1,15 @@
+
+===== 2026-07-18T23:44:15.560772+00:00 | REQUEST_EXCEPTION =====
+ClientHttpProxyError: 403, message='Forbidden', url='http://127.0.0.1:35209'
+
+===== 2026-07-18T23:44:15.910268+00:00 | REQUEST_EXCEPTION =====
+ClientHttpProxyError: 403, message='Forbidden', url='http://127.0.0.1:35209'
+
+===== 2026-07-18T23:44:16.266219+00:00 | REQUEST_EXCEPTION =====
+ClientHttpProxyError: 403, message='Forbidden', url='http://127.0.0.1:35209'
+
+===== 2026-07-18T23:44:16.616155+00:00 | REQUEST_EXCEPTION =====
+ClientHttpProxyError: 403, message='Forbidden', url='http://127.0.0.1:35209'
+
+===== 2026-07-18T23:44:16.964102+00:00 | REQUEST_EXCEPTION =====
+ClientHttpProxyError: 403, message='Forbidden', url='http://127.0.0.1:35209'
